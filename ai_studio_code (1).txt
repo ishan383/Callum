@@ -1,0 +1,104 @@
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-badge">Science-Backed Transformation</div>
+        <h1>Sculpt Your <span class="gradient-text">Ideal Physique</span> Through Science</h1>
+        <p class="subtitle">Transform your body with evidence-based fat loss and muscle-building strategies. Personalized coaching that delivers real, sustainable results.</p>
+        <a href="#apply" class="cta-button">Apply for Coaching</a>
+        <a href="#approach" class="cta-button cta-secondary">Learn My Method</a>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">23.3K+</div>
+                <div class="stat-label">Community Strong</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">555+</div>
+                <div class="stat-label">Transformations</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Science-Backed</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services">
+    <div class="container">
+        <h2 class="section-title">Training Specializations</h2>
+        <p class="section-subtitle">Comprehensive coaching across multiple disciplines to help you achieve your ideal physique</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏋️</div>
+                <h3>Strength Training</h3>
+                <p>Build functional strength and muscle mass with progressive overload and proper form.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🤸</div>
+                <h3>Calisthenics</h3>
+                <p>Master bodyweight movements for impressive strength and muscle control.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🏃</div>
+                <h3>Cardio & Conditioning</h3>
+                <p>Optimize cardiovascular health and endurance without sacrificing muscle.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🚴</div>
+                <h3>Cycling Programs</h3>
+                <p>Low-impact conditioning that complements your strength training perfectly.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🍽️</div>
+                <h3>Nutrition Coaching</h3>
+                <p>Science-based nutrition strategies for fat loss and muscle growth.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Progress Tracking</h3>
+                <p>Data-driven approach to monitor and optimize your transformation journey.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Approach Section -->
+<section class="approach" id="approach">
+    <div class="container">
+        <h2 class="section-title">My Coaching Approach</h2>
+        <p class="section-subtitle">A systematic, science-backed methodology that delivers consistent, sustainable results</p>
+        
+        <div class="approach-grid">
+            <div class="approach-item">
+                <div class="approach-number">1</div>
+                <div class="approach-content">
+                    <h3>Comprehensive Assessment</h3>
+                    <p>We start with a deep dive into your current physique, lifestyle, training history, and goals. This data forms the foundation of your personalized program.</p>
+                </div>
+            </div>
+            
+            <div class="approach-item">
+                <div class="approach-number">2</div>
+                <div class="approach-content">
+                    <h3>Custom Program Design</h3>
+                    <p>Based on your assessment, I create a tailored training and nutrition plan that fits your schedule, preferences, and body type.</p>
+                </div>
+            </div>
+            
+            <div class="approach-item">
+                <div class="approach-number">3</div>
+                <div class="approach-content">
+                    <h3>Progressive Implementation</h3>
+                    <p>You'll receive detailed workout programs, nutrition guidelines, and supplement protocols with video demonstrations and written instructions.</p>
+                </div>
+            </div>
+            
+            <div class="approach-item">
